@@ -1,5 +1,7 @@
-# Telco-churn-analysis
+Telco Customer Churn Analysis (Python)
+
 An exploratory analysis of customer churn at a telecom company. I used Python (pandas, matplotlib, seaborn) to find out which customers are most likely to leave and what the company could do about it.
+
 Business Questions
 What share of customers churn?
 Which customer groups (contract, internet service, payment method, tenure) churn the most?
